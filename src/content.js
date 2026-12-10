@@ -1,15 +1,15 @@
 const content = {
   profile: {
     name: "Rahul Ranjan",
-    title: "PhD Candidate in ECSE | AI & Digital Health",
-    affiliationLine1: "Machine Learning, Signal Processing & Mobile Health",
+    title: "PhD Researcher | AI/ML Engineer",
+    affiliationLine1: "Biomedical Signal Processing & Digital Health",
     affiliationLine2: "Monash University",
-    lastUpdated: "October 2026",
+    lastUpdated: "December 2026",
     quickFacts: [
       {
         label: "Focus",
-        value: "AI + Signal Intelligence",
-        detail: "Radar and mobile health sensing",
+        value: "AI for Health Informatics",
+        detail: "Biomedical signals & contactless monitoring",
       },
       {
         label: "Funding",
@@ -42,22 +42,22 @@ const content = {
   ],
   about: {
     blurb: [
-      "I am a Monash PhD candidate and Master of Artificial Intelligence graduate with a strong foundation in machine learning, signal processing, and computational physics.",
-      "My research applies machine learning and deep learning to reconstruct and clean noisy radar and physiological signals, enabling reliable sensing in challenging real-world conditions.",
-      "I develop AI-driven mobile health solutions for extracting accurate vital signs (HR, SpO₂, and BP) from smartphone video using robust signal processing and deep learning.",
+      "I am a PhD researcher in Electrical and Computer Systems Engineering at Monash University, and a Master of Artificial Intelligence graduate.",
+      "My research develops robust AI systems for biomedical signal processing and non-invasive health monitoring, with a focus on extracting vital signs from PPG, rPPG, and video data.",
+      "My work spans motion-artifact handling, temporal neural networks, computer vision, and clinically meaningful evaluation for real-world digital health.",
       "Alongside academic research, I bring industry experience in software development, predictive analytics, database infrastructure, and reproducible technical workflows.",
     ],
     highlights: [
-      "ML/DL-based radar signal reconstruction & cleaning",
-      "Contactless vitals from smartphone camera (no wearables)",
-      "Robust to motion artifacts & poor lighting",
-      "Edge-optimized models (real-time inference)",
-      "Clinically validated (AAMI/BHS standards)",
+      "AI/ML for biomedical signal processing and digital health",
+      "Contactless vital signs from PPG, rPPG, and video",
+      "Motion-artifact handling for real-world monitoring",
+      "Temporal neural networks and computer vision",
+      "Clinically meaningful evaluation of health models",
     ],
     updates: [
       {
         date: "March 2026",
-        text: "Starting PhD in Electrical & Computer Systems Engineering at Monash University (16 March 2026).",
+        text: "Began PhD research in Electrical & Computer Systems Engineering at Monash University.",
       },
       {
         date: "December 2025",
@@ -74,7 +74,47 @@ const content = {
     ],
     techStack: [
       {
-        title: "Programming Languages",
+        title: "Biomedical Signal Processing",
+        items: [
+          "Physiological Signals",
+          "PPG",
+          "rPPG",
+          "Motion Artifact Handling",
+          "Signal Filtering",
+          "Signal Reconstruction",
+          "Spectral Analysis",
+          "Radar Signal Processing",
+        ],
+      },
+      {
+        title: "Machine Learning & Deep Learning",
+        items: [
+          "PyTorch",
+          "TensorFlow",
+          "Scikit-learn",
+          "Keras",
+          "XGBoost",
+          "CNNs",
+          "Temporal Neural Networks",
+          "Transformers",
+          "Self-Attention",
+          "Anomaly Detection",
+        ],
+      },
+      {
+        title: "Computer Vision & Vital Signs",
+        items: [
+          "OpenCV",
+          "Computer Vision",
+          "Smartphone Video",
+          "Contactless Monitoring",
+          "Heart Rate Estimation",
+          "SpO₂ Estimation",
+          "Blood Pressure Estimation",
+        ],
+      },
+      {
+        title: "Programming & Data",
         items: [
           "Python",
           "SQL",
@@ -83,42 +123,16 @@ const content = {
           "MATLAB",
           "R",
           "Java",
-        ],
-      },
-      {
-        title: "ML/Deep Learning",
-        items: [
-          "PyTorch",
-          "TensorFlow",
-          "Scikit-learn",
-          "Keras",
-          "XGBoost",
-        ],
-      },
-      {
-        title: "Computer Vision & Signal",
-        items: [
-          "OpenCV",
-          "rPPG",
-          "Radar Signal Processing",
-          "Signal Reconstruction",
-          "Noise Reduction",
-          "Self-Attention",
-          "Spectral Filtering",
-          "Anomaly Detection",
-        ],
-      },
-      {
-        title: "Data & Visualization",
-        items: [
           "NumPy",
           "Pandas",
           "Matplotlib",
         ],
       },
       {
-        title: "Edge AI & Mobile",
+        title: "Clinical Evaluation & Edge AI",
         items: [
+          "Clinical Evaluation",
+          "AAMI/BHS Standards",
           "CoreML",
           "ONNX",
           "TensorFlow Lite",
@@ -204,11 +218,11 @@ const content = {
     },
   },
   researchInterests: [
-    "Machine learning and deep learning for radar signal reconstruction, denoising, and cleaning",
-    "Contactless vital sign monitoring from smartphone cameras (rPPG)",
-    "Robust signal processing for noisy, real-world physiological data",
-    "Edge AI: efficient deep learning on mobile devices with limited compute",
-    "Clinical validation: meeting AAMI/BHS standards for medical-grade accuracy",
+    "AI and deep learning for biomedical signal processing and health informatics",
+    "Contactless vital sign monitoring from PPG, rPPG, and smartphone video",
+    "Robust physiological signal pipelines and motion-artifact handling",
+    "Temporal neural networks and computer vision for digital health",
+    "Clinically meaningful evaluation of non-invasive health monitoring systems",
   ],
   researchTracks: [
     {
