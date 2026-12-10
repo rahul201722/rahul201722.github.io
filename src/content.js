@@ -451,7 +451,7 @@ const content = {
       org: "Monash University, Melbourne, Australia",
       period: "Semester 2, 2026",
       details: [
-        "Teaching Assistant for ECE3122 — Engineering Electromagnetics.",
+        "Teaching Assistant for ECE3121 — Engineering Electromagnetics.",
       ],
     },
     {
