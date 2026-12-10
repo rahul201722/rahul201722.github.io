@@ -350,14 +350,26 @@ const content = {
       group: "peer-reviewed",
       title:
         "A Human-Centric Transfer Learning Framework for Multi-Dataset Contactless Blood Pressure Assessment Using Smartphone Facial Video",
-      authors: "R. Ranjan, V. S. Roha, & M. R. Yuce",
-      venue: "IEEE SMC (2026)",
+      authors: "Ranjan, Rahul; Roha, Vishal Singh; Yuce, Mehmet Rasit",
+      venue: "2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC), 3582-3589",
       link: "https://ieeexplore.ieee.org/document/11788556",
+      doi: "10.1109/SMC63593.2026.11788556",
       blurb:
         "Introduces a human-centric transfer-learning framework for contactless blood-pressure assessment across multiple datasets using smartphone facial video.",
       plainLanguageImpact:
         "Supports more robust and transferable blood-pressure assessment across diverse datasets and users.",
       availableOnRequest: true,
+      citationBibtex: `@INPROCEEDINGS{11788556,
+  author={Ranjan, Rahul and Roha, Vishal Singh and Yuce, Mehmet Rasit},
+  booktitle={2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC)},
+  title={A Human-Centric Transfer Learning Framework for Multi-Dataset Contactless Blood Pressure Assessment Using Smartphone Facial Video},
+  year={2026},
+  volume={},
+  number={},
+  pages={3582-3589},
+  keywords={Smart phones;Aging;Printing;Modeling;Videos;Learning (artificial intelligence);Equations;Filtering;Morphology;Timing;Contactless Cardiovascular Monitoring;Machine Learning;Remote Photoplethysmography;Smartphone-based Monitoring;Transfer learning},
+  doi={10.1109/SMC63593.2026.11788556}
+}`,
     },
   ],
   researchInProgress: [
